@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Incidencias</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Quill Rich Text Editor -->
+    <link href="https://cdn.jsdelivr.net/npm/quill@2.0.2/dist/quill.snow.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/quill@2.0.2/dist/quill.js"></script>
+    <!-- Google API Loader -->
+    <script src="https://apis.google.com/js/api.js"></script>
+    <script src="https://accounts.google.com/gsi/client"></script>
+    <script>
+        window.tailwind.config = {
+          theme: {
+            extend: {
+              colors: {
+                primary: {
+                  DEFAULT: '#274f5c',
+                  dark: '#1a353d',
+                  light: '#3b7487',
+                  soft: '#eef3f5'
+                }
+              }
+            }
+          }
+        }
+    </script>
+    <style>
+      .ql-container { font-family: inherit !important; font-size: 0.875rem !important; border-bottom-left-radius: 1.5rem !important; border-bottom-right-radius: 1.5rem !important; background: #f8fafc; }
+      .ql-toolbar { border-top-left-radius: 1.5rem !important; border-top-right-radius: 1.5rem !important; background: white; border-bottom: 1px solid #e2e8f0 !important; padding-top: 8px !important; padding-bottom: 8px !important; }
+      .ql-editor { min-height: 300px; }
+      .ql-editor.ql-blank::before { color: #94a3b8 !important; font-style: normal !important; }
+      .ql-editor h1 { font-size: 2em; font-weight: bold; margin-bottom: 0.5em; }
+      .ql-editor h2 { font-size: 1.5em; font-weight: bold; margin-bottom: 0.5em; }
+      .ql-editor h3 { font-size: 1.25em; font-weight: bold; margin-bottom: 0.5em; }
+      .ql-snow .ql-picker.ql-header .ql-picker-label::before, .ql-snow .ql-picker.ql-header .ql-picker-item::before { content: 'Texto'; }
+      .ql-snow .ql-toolbar button.ql-header[value="1"]::after { content: 'H1'; font-weight: 900; font-size: 14px; display: block; line-height: 24px; text-align: center; }
+      .ql-snow .ql-toolbar button.ql-header[value="2"]::after { content: 'H2'; font-weight: 900; font-size: 14px; display: block; line-height: 24px; text-align: center; }
+      .ql-snow .ql-toolbar button.ql-header[value="3"]::after { content: 'H3'; font-weight: 900; font-size: 14px; display: block; line-height: 24px; text-align: center; }
+      .ql-snow .ql-toolbar button.ql-header svg { display: none !important; }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "@vitejs/plugin-react": "https://esm.sh/@vitejs/plugin-react@^5.1.2",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "vite": "https://esm.sh/vite@^7.3.1"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="bg-slate-50 text-slate-900 min-h-screen">
+    <div id="root"></div>
+    <script type="module" src="./index.tsx"></script>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>

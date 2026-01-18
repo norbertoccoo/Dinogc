@@ -1,0 +1,7 @@
+{
+  "name": "Dino_Incidencias",
+  "description": "Una aplicación profesional para la gestión de incidencias conectada a Google Sheets mediante Apps Script, con búsqueda avanzada y filtrado.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
